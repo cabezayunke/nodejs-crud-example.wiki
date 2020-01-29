@@ -46,6 +46,8 @@ Check v0/simple-api branch.
 * Router and controller could be spit up since they are not the same thing.
 * Validation coupled to router which makes it difficult to test it in isolation.
 
+Check v1/layered-architecture branch.
+
 ## V2 - Simplified Hexagonal Architecture
 
 > Router
@@ -75,6 +77,8 @@ Check v0/simple-api branch.
 * Hexagonal architecture could be clearer
 * No test doubles yet
 * Dependencies created in Controller
+
+Check v2/simplified-hexagonal branch
 
 ## V3 - Hexagonal Architecture (no ports)
 
@@ -114,4 +118,6 @@ Check v0/simple-api branch.
     * Saga pattern
     * Command Query Responsibility Segregation (CQRS) 
 
-NOTE: No ports due to Javascript nature means there is no actual contract and developers should be trusted to follow the concrete implementations
+NOTE: Due to Javascript prototypal nature we do not have interfaces, so we can have ports. This means there is no actual contract and developers should be trusted to follow the concrete implementations.
+
+Check v3/hexagonal branch
