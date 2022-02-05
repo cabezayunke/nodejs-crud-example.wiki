@@ -118,6 +118,6 @@ Check v2/simplified-hexagonal branch
     * Saga pattern
     * Command Query Responsibility Segregation (CQRS) 
 
-NOTE: Due to Javascript prototypal nature we do not have interfaces, so we can have ports. This means there is no actual contract and developers should be trusted to follow the concrete implementations.
+NOTE: Due to Javascript prototypal nature we do not have interfaces, so we can't have ports. This means there is no actual contract and developers should be trusted to follow the concrete implementations.
 
 Check v3/hexagonal branch
